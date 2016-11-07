@@ -9,7 +9,7 @@
 ### How to change robot strategy.
 Open file "Src/Modules/BehaviorControl/BehaviorControl2015/Options/GameControl/PlayingState.h"
 and change Role to yours here 
-'''option(PlayingState)
+''option(PlayingState)
 {
   initial_state(play)
   {
@@ -18,4 +18,4 @@ and change Role to yours here
       YourRole(); 
     }
   }
-}'''
+}''
