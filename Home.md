@@ -8,7 +8,8 @@
 
 ### How to set your robot's role
 You need to create your role in folder "/Src/Modules/BehaviorControl/BehaviorControl2015/Options/Roles/"
-Than in file "/Src/Modules/BehaviorControl/BehaviorControl2015/Options.h" add 
+Than in file "/Src/Modules/BehaviorControl/BehaviorControl2015/Options.h" add line
+    
     #include "Options/Roles/YourRole.h"
 
 ### How to change robot strategy
