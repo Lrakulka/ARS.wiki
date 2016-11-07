@@ -10,8 +10,6 @@
 Open file "Src/Modules/BehaviorControl/BehaviorControl2015/Options/GameControl/PlayingState.h"
 and change Role to yours here 
 
-
-
     option(PlayingState)
     {
       initial_state(play)
