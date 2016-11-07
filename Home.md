@@ -12,13 +12,13 @@ and change Role to yours here
 
 
 
-``option(PlayingState)
-{
-  initial_state(play)
-  {
-    action
+    option(PlayingState)
     {
-      YourRole(); 
+      initial_state(play)
+      {
+        action
+        {
+          YourRole(); 
+        }
+      }
     }
-  }
-}``
