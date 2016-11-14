@@ -26,3 +26,24 @@ and change Role to yours here
         }
       }
     }
+
+### Hot to add your custom animation
+Create your mof file. In the file set 
+
+    motion_id = "name of your animation"
+
+Add transaction for the animation
+
+    transition "name of your animation" "name of your animation" start
+
+Add your action name in property header file. For example in SpecialActionRequest.h
+edit next lines
+
+    ENUM(SpecialActionID,
+  {,
+    playDead,
+    sitDown,
+    stand,
+    standHigh,
+    "your animation name",
+  });
