@@ -37,7 +37,7 @@ Add transaction for the animation
     transition "name of your animation" "name of your animation" start
 
 Add your action name in property header file. For example in SpecialActionRequest.h
-edit next lines
+edit next line
 
     ENUM(SpecialActionID,
     {,
