@@ -40,10 +40,10 @@ Add your action name in property header file. For example in SpecialActionReques
 edit next lines
 
     ENUM(SpecialActionID,
-  {,
-    playDead,
-    sitDown,
-    stand,
-    standHigh,
-    "your animation name",
-  });
+    {,
+       playDead,
+       sitDown,
+       stand,
+       standHigh,
+       "your animation name",
+    });
