@@ -6,6 +6,10 @@
 ### How to get robot's current position
 `RobotPose` contains the believed position
 
+
+### How to get robot's number
+`theRobotInfo.number`
+
 ### How to set your robot's role
 You need to create your role in folder "/Src/Modules/BehaviorControl/BehaviorControl2015/Options/Roles/"
 Then in file "/Src/Modules/BehaviorControl/BehaviorControl2015/Options.h" add line
